@@ -1,4 +1,4 @@
-# 2021 Crypto CTF (2nd) - 39st
+# 2021 Crypto CTF (3rd) - 39th
 
 ## Writeup
 * solved
@@ -40,6 +40,6 @@
 - Team (Killua4564)
 ![](image1.png)
 
-- Challeneges
+- Challenges
 ![](image2.png)
 ![](image3.png)
